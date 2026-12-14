@@ -1,5 +1,19 @@
 # Changelog
 
+## 59.1.0
+
+### Minor Changes
+
+- [iOS] A module built from its checked-in Package.swift can depend on the `ExpoMediaSessionHeaders` package, which the SwiftPM plugin emits over the new `ExpoMediaSessionHeaders.xcframework` of `expo-media-session`. `expo-media-session` publishes its precompiled XCFrameworks, including the headers XCFramework, in the npm package. ([#54849](https://github.com/expo/expo/pull/54849) by [@alanjhughes](https://github.com/alanjhughes))
+
+### Patch Changes
+
+- Upgrade `@react-native-community/datetimepicker` to 9.3.1. ([#55461](https://github.com/expo/expo/pull/55461) by [@gabrieldonadel](https://github.com/gabrieldonadel))
+- [Web] Fix `expo/AppEntry.js` loading the native `registerRootComponent()` on web. ([#54735](https://github.com/expo/expo/pull/54735) by [@hassankhan](https://github.com/hassankhan))
+- Updated dependencies. ([#55490](https://github.com/expo/expo/pull/55490), [#54973](https://github.com/expo/expo/pull/54973), [#54976](https://github.com/expo/expo/pull/54976), [#55367](https://github.com/expo/expo/pull/55367), [#54964](https://github.com/expo/expo/pull/54964))
+  - expo-modules-core@59.0.2
+  - @expo/cli@59.0.2
+
 ## 59.0.1
 
 ### Patch Changes
